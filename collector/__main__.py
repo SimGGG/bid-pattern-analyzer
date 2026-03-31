@@ -36,9 +36,9 @@ from .api import (
 
 BASE_URL = "http://apis.data.go.kr/1230000/as/ScsbidInfoService"
 
-# Default collection period: 6 months
+# Default collection period: from 2025-07-01 to today
 DEFAULT_START = "2025-07-01"
-DEFAULT_END = "2025-12-31"
+DEFAULT_END = dt.date.today().isoformat()
 DAILY_LIMIT = 1000
 NUM_OF_ROWS = 999
 TIMEOUT = 30
