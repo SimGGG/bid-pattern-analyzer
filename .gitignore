@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Data (large files / collected data)
+data/bid_analysis.db
+data/cache/
+data/*.csv
+data/*.html
+data/*.png
+
+# Docs (API spec documents)
+docs/
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
